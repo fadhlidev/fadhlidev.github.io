@@ -1,68 +1,34 @@
-# Fadhli Syaifullah — GitHub Page
+# fadhlidev.github.io
 
-A personal portfolio website for **Fadhli Syaifullah**, built as a simple static site and hosted on GitHub Pages.
+Personal portfolio of **Fadhli Syaifullah** — fullstack developer (Node.js, Go, Java, React).
+Live at <https://fadhlidev.github.io>.
 
-## Overview
+Plain HTML + CSS, no build step, no framework, no dependencies.
 
-This project is a one-page portfolio site that highlights:
+## Files
 
-- Personal introduction
-- Skills and technologies
-- Work experience
-- Selected projects
-- Contact information
+| File | Purpose |
+| --- | --- |
+| `index.html` | The whole site: hero, experience, projects, skills, writing, contact |
+| `styles.css` | Theme tokens (light/dark) and layout |
+| `fadhli-syaifullah-resume.pdf` | Downloadable CV |
+| `og-image.jpg` | Social share card (1200x630) |
+| `sitemap.xml`, `robots.txt` | SEO |
+| `blog.html`, `post.html` | Redirects to <https://www.fadhlidev.web.id> |
+| `.archive/` | Previous version of the site |
 
-## Features
+## Local preview
 
-- Responsive single-page layout
-- Smooth scrolling navigation
-- Modern dark portfolio design
-- SEO-friendly metadata
-- Open Graph and Twitter card support
-- Structured data via JSON-LD
-- Lightweight static implementation
-
-## Tech Stack
-
-- HTML
-- CSS
-- JavaScript
-- Google Fonts
-
-## Project Structure
-
-- `index.html` — Main portfolio page
-- `favicon.ico` — Site icon
-
-## Local Usage
-
-Open `index.html` directly in a browser, or serve it with any static file server.
-
-Example:
-
-```bash
-npx serve .
+```sh
+python -m http.server 8000
 ```
 
-## Deployment
+## Dark mode
 
-This site is designed for deployment on **GitHub Pages**.
+Theme follows the OS by default and is overridable via the header toggle; the choice is
+stored in `localStorage` under `theme` and applied before first paint to avoid a flash.
 
-Typical steps:
+## Updating content
 
-1. Push the repository to GitHub
-2. Enable GitHub Pages in the repository settings
-3. Select the branch containing `index.html`
-4. Access the site from the GitHub Pages URL
-
-## Contact
-
-If you want to reach the site owner:
-
-- GitHub: [fadhlidev](https://github.com/fadhlidev)
-- LinkedIn: [Fadhli Syaifullah](https://linkedin.com/in/fadhlisyaifullah)
-- Email: fadhlisyaifullah@proton.me
-
-## License
-
-No license has been specified yet.
+Edit `index.html` directly. If experience or projects change, also refresh the
+`application/ld+json` block in `<head>` so structured data stays accurate.
